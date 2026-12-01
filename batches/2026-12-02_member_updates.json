@@ -1,0 +1,593 @@
+{
+ "presentationId": "19gCpJqTadCAhGcVfNyVe0Z3qoyr1cq4kUx8KHQOS9Jc",
+ "basedOnRevisionId": "qKrlRmZ_CgqqtQ",
+ "requests": [
+  {
+   "deleteText": {
+    "objectId": "he02e732bb1fe039_4_19",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "he02e732bb1fe039_4_19",
+    "insertionIndex": 0,
+    "text": "1.汽車配件製造公司\n2.機器人公司\n3.眼睛保養設備公司\n4.植物生長調節劑及特種肥料研發公司\n5.樹脂與複合材料公司(上市)"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "SLIDES_API586296259_121",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "SLIDES_API586296259_121",
+    "insertionIndex": 0,
+    "text": "1.汽車配件製造公司\n2.機器人公司\n3.眼睛保養設備公司\n4.植物生長調節劑及特種肥料研發公司\n5.樹脂與複合材料公司(上市)"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "hc9d8e59f33509ff_18_20",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "hc9d8e59f33509ff_18_20",
+    "insertionIndex": 0,
+    "text": "1. 台灣飲料充填代工廠\n2. 人資顧問陪跑"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "hc9d8e59f33509ff_39_1601",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "hc9d8e59f33509ff_39_1601",
+    "insertionIndex": 0,
+    "text": "1. 台灣飲料充填代工廠\n2. 人資顧問陪跑"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "h74bf7f1f7a42ffbe_12_19",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "h74bf7f1f7a42ffbe_12_19",
+    "insertionIndex": 0,
+    "text": "1. 新竹關西可20人開會的空間\n2. 有工廠設計經驗的建築師\n3. 八德大湳40坪餐飲或零售營運團隊"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "SLIDES_API586296259_16",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "SLIDES_API586296259_16",
+    "insertionIndex": 0,
+    "text": "1. 新竹關西可20人開會的空間\n2. 有工廠設計經驗的建築師\n3. 八德大湳40坪餐飲或零售營運團隊"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "h74bf7f1f7a42ffbe_12_20",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "h74bf7f1f7a42ffbe_12_20",
+    "insertionIndex": 0,
+    "text": "1.桃園、台南工業區土地投資機會\n2.經理人百大MVP得獎經驗\n3.12/17越南辦公室參訪行程"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "SLIDES_API586296259_17",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "SLIDES_API586296259_17",
+    "insertionIndex": 0,
+    "text": "1.桃園、台南工業區土地投資機會\n2.經理人百大MVP得獎經驗\n3.12/17越南辦公室參訪行程"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "hc9d8e59f33509ff_37_18",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "hc9d8e59f33509ff_37_18",
+    "insertionIndex": 0,
+    "text": "1. 新店地區兩房到三房的新成屋\u000b2. 能協助家族資產盤點、傳承及稅務規劃的專業人士"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "hc9d8e59f33509ff_39_774",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "hc9d8e59f33509ff_39_774",
+    "insertionIndex": 0,
+    "text": "1. 新店地區兩房到三房的新成屋\u000b2. 能協助家族資產盤點、傳承及稅務規劃的專業人士"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "hc9d8e59f33509ff_32_84",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "hc9d8e59f33509ff_32_84",
+    "insertionIndex": 0,
+    "text": "1. 正在募資、希望引進策略股東的企業\u000b2. 尋求併購的企業主或出售旅行社公司\u000b3. 尋找收購標的或共同投資的 VC／PE"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "hc9d8e59f33509ff_39_992",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "hc9d8e59f33509ff_39_992",
+    "insertionIndex": 0,
+    "text": "1. 正在募資、希望引進策略股東的企業\u000b2. 尋求併購的企業主或出售旅行社公司\u000b3. 尋找收購標的或共同投資的 VC／PE"
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "AI Token 預算控管：分部門、分專案控管，不爆表、不超支",
+     "matchCase": true
+    },
+    "replaceText": "AWS/GCP/Azure 雲端使用與 AI 結合，資料安全",
+    "pageObjectIds": [
+     "he02e732bb1fe039_7_0",
+     "SLIDES_API586296259_79"
+    ]
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "FDE 企業 AI 導入：讓企業自由選擇所有 AI 模型",
+     "matchCase": true
+    },
+    "replaceText": "Claude/GPT/Gemini 訂閱採購，安全合規",
+    "pageObjectIds": [
+     "he02e732bb1fe039_7_0",
+     "SLIDES_API586296259_79"
+    ]
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "企業 AI 導入：協助企業導入 AI，完善採購合規",
+     "matchCase": true
+    },
+    "replaceText": "AI Token 預算控管：分部門、分專案控管，不爆表、不超支",
+    "pageObjectIds": [
+     "he02e732bb1fe039_7_0",
+     "SLIDES_API586296259_79"
+    ]
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "he02e732bb1fe039_7_18",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "he02e732bb1fe039_7_18",
+    "insertionIndex": 0,
+    "text": "1. AI內容/商學院/媒體網紅 合作\n2. 尋求 AI課程講師（小學/中學/大學社會組）"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "SLIDES_API586296259_94",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "SLIDES_API586296259_94",
+    "insertionIndex": 0,
+    "text": "1. AI內容/商學院/媒體網紅 合作\n2. 尋求 AI課程講師（小學/中學/大學社會組）"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "he02e732bb1fe039_7_19",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "he02e732bb1fe039_7_19",
+    "insertionIndex": 0,
+    "text": "1. 板橋江子翠全新事務所釋出，可低價收購\n2. 全新AI教育空間（20人/12人），中山北路雙連站，可長期課程規劃"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "SLIDES_API586296259_95",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "SLIDES_API586296259_95",
+    "insertionIndex": 0,
+    "text": "1. 板橋江子翠全新事務所釋出，可低價收購\n2. 全新AI教育空間（20人/12人），中山北路雙連站，可長期課程規劃"
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "NO.005 廖閎 Selwyn Pre-IPO 企業財務顧問",
+     "matchCase": true
+    },
+    "replaceText": "NO.005 廖閎 Selwyn Pre-IPO 企業財務顧問-電子零組件",
+    "pageObjectIds": [
+     "h27588c3659e8e52f_32_391",
+     "SLIDES_API586296259_155"
+    ]
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "OOOO有限公司",
+     "matchCase": true
+    },
+    "replaceText": "具備 財務會計 / 公司治理 / 供應鏈 / 天使投資 的專業經理人",
+    "pageObjectIds": [
+     "h27588c3659e8e52f_32_391",
+     "SLIDES_API586296259_155"
+    ]
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "h27588c3659e8e52f_32_399",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "h27588c3659e8e52f_32_399",
+    "insertionIndex": 0,
+    "text": "企業端｜營運、財務、治理\n工作經驗涵蓋電子零組件、傳統製造、貿易代理、電信、投資控股等行業。\n從私人公司 IPO 到上市送件，多次執行建置財會流程、帳務整理及公司治理制度。\n曾任 IPC 大廠採購長幕僚，熟悉電子零組件成本結構及供應鏈，及KPI 制度營運。\n投資與新創公司\n投資分析專案及盡職調查。\n天使投資人（美國與台灣），從投資方的角度看公司發展。"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "SLIDES_API586296259_163",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "SLIDES_API586296259_163",
+    "insertionIndex": 0,
+    "text": "企業端｜營運、財務、治理\n工作經驗涵蓋電子零組件、傳統製造、貿易代理、電信、投資控股等行業。\n從私人公司 IPO 到上市送件，多次執行建置財會流程、帳務整理及公司治理制度。\n曾任 IPC 大廠採購長幕僚，熟悉電子零組件成本結構及供應鏈，及KPI 制度營運。\n投資與新創公司\n投資分析專案及盡職調查。\n天使投資人（美國與台灣），從投資方的角度看公司發展。"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "h27588c3659e8e52f_32_405",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "h27588c3659e8e52f_32_405",
+    "insertionIndex": 0,
+    "text": "一般引薦：有穩定營收，有著想往資本市場規劃或IPO想法的創辦團隊。\n\n理想引薦：已具備相關體質、正走向上市之路的公司。\n\n夢幻引薦：正在找 CFO / 財會主管的準上市櫃公司創辦團隊。"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "SLIDES_API586296259_169",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "SLIDES_API586296259_169",
+    "insertionIndex": 0,
+    "text": "一般引薦：有穩定營收，有著想往資本市場規劃或IPO想法的創辦團隊。\n\n理想引薦：已具備相關體質、正走向上市之路的公司。\n\n夢幻引薦：正在找 CFO / 財會主管的準上市櫃公司創辦團隊。"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "h27588c3659e8e52f_32_406",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "h27588c3659e8e52f_32_406",
+    "insertionIndex": 0,
+    "text": "1.有往資本市場規劃的創辦團隊\u000b2.已具備相關體質、加強財務或治理的公司\u000b3.討論12/7起美股改為全天交易的流動性變化"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "SLIDES_API586296259_170",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "SLIDES_API586296259_170",
+    "insertionIndex": 0,
+    "text": "1.有往資本市場規劃的創辦團隊\u000b2.已具備相關體質、加強財務或治理的公司\u000b3.討論12/7起美股改為全天交易的流動性變化"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "h27588c3659e8e52f_32_407",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "h27588c3659e8e52f_32_407",
+    "insertionIndex": 0,
+    "text": "1. IPO 體質健檢與想法初步討論\n2. CVC投資新創對於ESG評鑑的得分\n3. 12/2 一起參加台大創創活動及12/9台灣機器人年會"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "SLIDES_API586296259_171",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "SLIDES_API586296259_171",
+    "insertionIndex": 0,
+    "text": "1. IPO 體質健檢與想法初步討論\n2. CVC投資新創對於ESG評鑑的得分\n3. 12/2 一起參加台大創創活動及12/9台灣機器人年會"
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "NO.042 高懷萱 Monica 食品、保養品貿易",
+     "matchCase": true
+    },
+    "replaceText": "NO.042 高懷萱 Monica 品牌經營・國際貿易・市場開發",
+    "pageObjectIds": [
+     "h27588c3659e8e52f_32_276",
+     "SLIDES_API586296259_206"
+    ]
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "OOOO有限公司",
+     "matchCase": true
+    },
+    "replaceText": "MANNAN TRADING PTE. LTD",
+    "pageObjectIds": [
+     "h27588c3659e8e52f_32_276",
+     "SLIDES_API586296259_206"
+    ]
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "h27588c3659e8e52f_32_284",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "h27588c3659e8e52f_32_284",
+    "insertionIndex": 0,
+    "text": "集團品牌策略與市場開發（美妝保養、健康食品、精品食品）。\n跨國供應鏈與產品開發（台灣／越南／馬來西亞等OEM／ODM合作）。\n國際貿易與通路佈局（台灣、越南、新加坡、馬來西亞及歐美市場）。\n品牌孵化與營運規劃（產品定位、包裝設計、行銷與銷售策略）。\n整合跨境資源，協助品牌從產品開發到國際市場落地。"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "SLIDES_API586296259_214",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "SLIDES_API586296259_214",
+    "insertionIndex": 0,
+    "text": "集團品牌策略與市場開發（美妝保養、健康食品、精品食品）。\n跨國供應鏈與產品開發（台灣／越南／馬來西亞等OEM／ODM合作）。\n國際貿易與通路佈局（台灣、越南、新加坡、馬來西亞及歐美市場）。\n品牌孵化與營運規劃（產品定位、包裝設計、行銷與銷售策略）。\n整合跨境資源，協助品牌從產品開發到國際市場落地。"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "h27588c3659e8e52f_32_290",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "h27588c3659e8e52f_32_290",
+    "insertionIndex": 0,
+    "text": "一般引薦：有產品開發、代工（OEM/ODM）、包裝設計或國際貿易需求的企業。\n\n理想引薦：具通路資源（電商、連鎖、百貨、藥妝、精品超市）的品牌或代理商。\n\n夢幻引薦：具國際市場（歐美／中東／東南亞）合作或投資意向的策略夥伴。"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "SLIDES_API586296259_220",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "SLIDES_API586296259_220",
+    "insertionIndex": 0,
+    "text": "一般引薦：有產品開發、代工（OEM/ODM）、包裝設計或國際貿易需求的企業。\n\n理想引薦：具通路資源（電商、連鎖、百貨、藥妝、精品超市）的品牌或代理商。\n\n夢幻引薦：具國際市場（歐美／中東／東南亞）合作或投資意向的策略夥伴。"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "h27588c3659e8e52f_32_291",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "h27588c3659e8e52f_32_291",
+    "insertionIndex": 0,
+    "text": "1. 台灣／新馬具通路資源的合作夥伴（電商、實體通路、團購）\u000b2. 食品、保健品或美妝相關的品牌併購或策略投資機會\u000b3. 歐洲市場的通路合作或代理資源"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "SLIDES_API586296259_221",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "SLIDES_API586296259_221",
+    "insertionIndex": 0,
+    "text": "1. 台灣／新馬具通路資源的合作夥伴（電商、實體通路、團購）\u000b2. 食品、保健品或美妝相關的品牌併購或策略投資機會\u000b3. 歐洲市場的通路合作或代理資源"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "h27588c3659e8e52f_32_292",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "h27588c3659e8e52f_32_292",
+    "insertionIndex": 0,
+    "text": "1. 美妝保養與面膜系列（台灣 OEM）可洽談通路合作與代理\n2. 堅果巧克力、咖啡、果乾等健康零食產品（越南 OEM）\n3. 東南亞供應鏈資源與工廠合作窗口（台灣／越南／馬來西亞）"
+   }
+  },
+  {
+   "deleteText": {
+    "objectId": "SLIDES_API586296259_222",
+    "textRange": {
+     "type": "ALL"
+    }
+   }
+  },
+  {
+   "insertText": {
+    "objectId": "SLIDES_API586296259_222",
+    "insertionIndex": 0,
+    "text": "1. 美妝保養與面膜系列（台灣 OEM）可洽談通路合作與代理\n2. 堅果巧克力、咖啡、果乾等健康零食產品（越南 OEM）\n3. 東南亞供應鏈資源與工廠合作窗口（台灣／越南／馬來西亞）"
+   }
+  },
+  {
+   "duplicateObject": {
+    "objectId": "h26719ce2959d3b5d_1_0",
+    "objectIds": {
+     "h26719ce2959d3b5d_1_0": "rick_backup_20261202"
+    }
+   }
+  },
+  {
+   "updateSlidesPosition": {
+    "slideObjectIds": [
+     "rick_backup_20261202"
+    ],
+    "insertionIndex": 148
+   }
+  }
+ ]
+}

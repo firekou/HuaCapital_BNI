@@ -111,3 +111,15 @@
 - 例會前夜常有人同時編輯，revision 鎖會一直失敗 → 改用只含 `replaceAllText` 的批次（整句比對＋`pageObjectIds` 限定頁面），不用 revision 鎖也不會改錯地方。
 - 寫完一定回讀比對＋看縮圖（`read_slide_page_thumbnail`）確認沒有溢出。
 - 跨檔新增頁面（新會員、整頁圖片）仍然只能用 Chrome「匯入投影片」。
+
+## 附錄 B：2026-12-02 實測補充
+
+1. **找出有更新的會員檔，最快的方法**：在整個 Drive 搜尋 `modifiedTime > '<上次同步時間>' and mimeType != folder`，再用 `data/member_folders.csv` 對照 parentId，篩出會員資料夾裡的檔案。另外搜尋 `createdTime > 上次同步` 的資料夾，確認有沒有新會員。
+2. **Drive 的 `canEdit` 不可信**：Drive metadata 一直顯示 `canEdit:false`，但 Slides 連接器實際上寫得進去。判斷有沒有權限，以實際寫入結果為準。
+3. **例會前夜一定有人同時編輯**：
+   - revision 鎖失敗時，只讀 `revisionId`（很小），確認目標文字框沒變，就立刻重送。
+   - `deleteText ALL` + `insertText index 0` 不依賴字元位置，適合在這種情況重試。
+   - 搬移投影片前，要重新確認目標索引（這次寫入期間別人新增了 4 頁，複製頁一開始放錯位置）。
+4. **補備份區的頁面**：如果主簡報裡已經有該會員的頁面，用 `duplicateObject` 加 `updateSlidesPosition` 複製到備份區，不需要 Chrome。
+5. **會員只交圖片頁、主簡報還是 OOOO**：先把圖片內容轉成文字，填進範本頁的文字框，例會至少有內容可以講。之後再用 Chrome 匯入原圖。如果有人已經把圖片蓋上去，要清掉會從圖片邊緣露出來的文字。
+6. **讀圖片頁**：Google 簡報用 `read_slide_page_thumbnail`（LARGE）；.pptx 用 `soffice` 轉 PDF，再用 `pdftoppm -r 160` 轉圖，切成上下兩半放大閱讀，避免讀錯字。
