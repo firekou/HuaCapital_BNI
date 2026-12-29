@@ -132,3 +132,5 @@
 4. **版型大改的頁面**（例：吳念真改成整段長文加 logo）不要硬改文字框，改用 Chrome 匯入。
 5. **寫入權限可能在同步途中失效**：先送整句替換（風險低），再送結構性變更；被拒時重試一次就停，未送出的部分存進批次檔。
 6. **大量讀檔交給子代理**：讓子代理把每份會員檔的原文存成 JSON，主流程用腳本比對（「檔案有、主簡報沒有」的行），可以避免對話內容爆量。
+7. **兩種倒數影片**：`1WmrB0RERx…` 是「10sec 倒數.mp4」，`1KK67ZGjSE7z3t0mjsDMWcqFedH8JlPuI` 才是「30sec倒數.mp4」。檢查計時器時要看影片 id，不能只看有沒有影片。
+8. **連接器限制（12/29 實測）**：帶 `requiredRevisionId` 的批次和 `createVideo` 都回 Permission denied；不帶鎖的 `replaceAllText`、`deleteText`、`insertText` 可以寫入。補影片要用 Chrome 複製貼上。
